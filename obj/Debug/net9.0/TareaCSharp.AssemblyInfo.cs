@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TareaCSharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d811e8fc27c99bb7d74e32ce920f189984706bc5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+646c2dde00e1f1ef5832b635b98d74d27ffdf8b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("TareaCSharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TareaCSharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
