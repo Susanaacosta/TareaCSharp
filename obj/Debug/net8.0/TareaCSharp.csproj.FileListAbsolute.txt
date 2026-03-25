@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\TareaCSharp\bin\Debug\net8.0\TareaCSharp.exe
+C:\Users\ASUS\Desktop\TareaCSharp\bin\Debug\net8.0\TareaCSharp.deps.json
+C:\Users\ASUS\Desktop\TareaCSharp\bin\Debug\net8.0\TareaCSharp.runtimeconfig.json
+C:\Users\ASUS\Desktop\TareaCSharp\bin\Debug\net8.0\TareaCSharp.dll
+C:\Users\ASUS\Desktop\TareaCSharp\bin\Debug\net8.0\TareaCSharp.pdb
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.dll
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\refint\TareaCSharp.dll
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.pdb
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\TareaCSharp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\TareaCSharp\obj\Debug\net8.0\ref\TareaCSharp.dll
